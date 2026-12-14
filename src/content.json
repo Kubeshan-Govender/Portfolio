@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "Kubeshan Govender · Software Developer",
+    "description": "Portfolio of Kubeshan Govender, a software developer in KwaZulu-Natal, South Africa. Education, experience, projects, skills and CV."
+  },
+  "person": {
+    "name": "Kubeshan Govender",
+    "shortName": "Kubeshan",
+    "class": "Software Developer",
+    "specialty": "C#/.NET, SQL and full-stack web development",
+    "city": "KwaZulu-Natal, South Africa",
+    "targetRole": "software developer",
+    "email": "kubeshangovender040908@gmail.com",
+    "github": "https://github.com/Kubeshan-Govender",
+    "linkedin": "",
+    "cvPdf": "cv.pdf"
+  },
+  "copy": {
+    "skipLink": "Skip to content",
+    "nav": { "journey": "Journey", "projects": "Projects", "skills": "Skills", "gameView": "Game view", "classicView": "Classic CV", "viewGroup": "View mode", "downloadCv": "Download CV" },
+    "hero": {
+      "eyebrow": "PLAYER ONE · CLASS: SOFTWARE DEVELOPER",
+      "title": "Hi, I'm {name}. Welcome to my journey.",
+      "intro": "Developer focused on {specialty}. Based in {city} and always ready for the next quest as a {targetRole}.",
+      "start": "▶ Press start",
+      "contact": "Contact me"
+    },
+    "journey": {
+      "eyebrow": "WORLD MAP",
+      "title": "Education & experience",
+      "help": "Click a level, or use the arrows, to travel through my journey.",
+      "progress": "Progress: level {n} of {total}",
+      "level": "LEVEL",
+      "skillsUnlocked": "SKILLS UNLOCKED",
+      "prev": "◀ Previous level",
+      "next": "Next level ▶",
+      "status": { "done": "COMPLETED", "current": "IN PROGRESS", "next": "NEXT QUEST" }
+    },
+    "projects": { "eyebrow": "SIDE QUESTS COMPLETED", "title": "Projects", "noImage": "[ project screenshot ]", "demo": "Live demo ↗", "repo": "Source code ↗" },
+    "skills": { "eyebrow": "INVENTORY", "title": "Skills & tools" },
+    "contact": {
+      "eyebrow": "PLAYER 2, READY?",
+      "title": "Let's team up.",
+      "text": "Hiring, or have a project in mind? Send me a message and I'll get back to you.",
+      "github": "GitHub ↗",
+      "linkedin": "LinkedIn ↗",
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "message": "Message",
+      "messagePlaceholder": "Tell me about the role or project",
+      "send": "Send message",
+      "sending": "Sending…",
+      "sent": "Message sent ✓",
+      "error": "Something went wrong. Please email me directly instead.",
+      "subject": "Portfolio enquiry from {name}"
+    },
+    "footer": { "thanks": "Thanks for playing ♥" }
+  },
+  "levels": [
+    { "kind": "High school", "title": "Mountview Secondary School", "sub": "National Senior Certificate (with merit)", "dates": "Graduated 2022", "desc": "Completed my National Senior Certificate and received a Matric Merit Certificate, building the maths foundation that led me into computer science.", "skills": ["Mathematics", "Discipline", "Curiosity"], "status": "done" },
+    { "kind": "First job", "title": "Faith Marquee Hire", "sub": "Marquee Rigger", "dates": "2019 — 2023", "desc": "Installed, dismantled and maintained event structures for private and corporate events, working as a team under strict deadlines.", "skills": ["Teamwork", "Working under pressure", "Reliability"], "status": "done" },
+    { "kind": "IT support", "title": "Faith Trucking", "sub": "IT Support, Admin & Fleet Maintenance Assistant", "dates": "2023 — Present", "desc": "Automated delivery-note data capture to improve speed and accuracy, and handled invoicing, statements, client emails and day-to-day computer support.", "skills": ["Automation", "IT support", "Business admin"], "status": "done" },
+    { "kind": "Bootcamp", "title": "FNB App Academy", "sub": "Certificate in Full Stack Development", "dates": "2025", "desc": "Completed FNB App Academy's full-stack development programme and took part in the 2025 Inter-Varsity Hackathon.", "skills": ["Full-stack development", "Web apps", "Hackathons"], "status": "done" },
+    { "kind": "Leadership", "title": "Unisa Developer Society (UDS)", "sub": "Regional Representative & Deputy Treasurer", "dates": "Apr 2025 — Dec 2025", "desc": "Represented the society in KwaZulu-Natal, engaged with members and university stakeholders, and helped track expenses, estimate budgets and reconcile accounts.", "skills": ["Leadership", "Budgeting", "Communication"], "status": "done" },
+    { "kind": "Degree", "title": "University of South Africa (UNISA)", "sub": "BSc Applied Mathematics & Computer Science", "dates": "Completed 2026", "desc": "A degree that brought together mathematical thinking, computing and the habit of working through complex problems step by step.", "skills": ["Algorithms", "C++", "Applied maths"], "status": "done" },
+    { "kind": "Job", "title": "Traq Software Solutions", "sub": "Junior Software Developer", "dates": "Feb 2026 — Present", "desc": "Contributing to software development in a professional team: applying programming, debugging and problem-solving skills to production-ready solutions, and working with teammates to turn requirements into reliable features.", "skills": ["C#", "SQL", "Debugging"], "status": "current" },
+    { "kind": "Next quest", "title": "Your team?", "sub": "Software developer", "dates": "Open to opportunities", "desc": "I'd love to keep growing on a team that builds useful, well-crafted software, where I can learn from experienced engineers and own real features.", "skills": ["Ready to learn", "Team player"], "status": "next" }
+  ],
+  "projects": [
+    { "title": "Mars Rover: First Footprints", "desc": "A physics-based Unity game: drive a six-wheel rover with an articulated rocker-bogie suspension, motor-driven wheels and terrain-dependent grip across Mars, scan sites, collect rock samples and transmit the data back to base. All sound is synthesised in code.", "tags": ["Unity 6", "C#", "Game physics"], "image": "assets/projects/mars-rover.jpg", "demo": "", "repo": "https://github.com/Kubeshan-Govender/MarsRover" },
+    { "title": "Invoice Builder", "desc": "A practical desktop tool that simplifies invoice creation, client billing and everyday business admin. Built to solve a real problem I saw at work.", "tags": ["C#", "Desktop app", "Business tools"], "image": "", "demo": "", "repo": "https://github.com/Kubeshan-Govender/Invoice-Builder" },
+    { "title": "Car Dealership Website", "desc": "A static website for a local car salesman, focused on presenting stock and contact details in a clear, approachable way.", "tags": ["HTML", "CSS", "Client work"], "image": "", "demo": "", "repo": "https://github.com/Kubeshan-Govender/Car-Dealership" },
+    { "title": "Portfolio Website", "desc": "This site: a game-themed, accessible portfolio with a world-map journey and a one-click classic CV view for recruiters.", "tags": ["React", "TypeScript", "Vite"], "image": "", "demo": "", "repo": "https://github.com/Kubeshan-Govender/Portfolio" }
+  ],
+  "skills": [
+    { "group": "Languages", "items": ["C#", "C++", "JavaScript", "TypeScript", "SQL", "HTML", "CSS"] },
+    { "group": "Frameworks", "items": [".NET Framework", "Qt Framework", "Unity", "React"] },
+    { "group": "Tools", "items": ["Microsoft SQL Server", "Visual Studio", "Git & GitHub", "Microsoft Office"] },
+    { "group": "Soft skills", "items": ["Problem solving", "Debugging", "Team collaboration", "Technical communication"] }
+  ]
+}
