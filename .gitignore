@@ -6,3 +6,4 @@ dist/
 
 # Visual Studio local files
 .vs/
+*.tsbuildinfo

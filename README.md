@@ -1,75 +1,38 @@
-# Developer Atlas — Vue 3 + Vite
+# Kubeshan Govender — Portfolio
 
-A calm, pastel-green portfolio with an illustrated interactive map, project cards, career timeline, skills, credentials, and contact details. The site is built with **Vue 3 + Vite** and deploys to **GitHub Pages** using GitHub Actions.
+A one-page, game-themed developer portfolio (a world map of levels to travel through) that stays
+recruiter friendly: a **Classic CV** toggle, a one-click CV download and plain headings.
 
-## Requirements
+Built with Vite + React + TypeScript and plain CSS (custom properties). Fonts are self-hosted via Fontsource.
 
-- Node.js 20.19+ or 22.12+ recommended
-- npm
+## Editing content
+
+Everything on the page (text, levels, projects, skills, links, page title and meta description)
+comes from [`src/content.json`](src/content.json). Edit that file and rebuild; no component changes needed.
+
+- `levels[].status` is `done`, `current` or `next`. The `current` level is selected by default;
+  `next` levels are left out of the Classic CV view. Any number of levels works.
+- Leave `demo`, `image` or `linkedin` empty (`""`) to hide that link or show a placeholder.
+- Images and the CV live in [`public/`](public); reference them without a leading slash, e.g. `"assets/docs/Kubeshan-Govender-CV.pdf"`.
+
+Recruiters can be sent straight to the CV view: `https://<user>.github.io/Portfolio/?view=classic`.
 
 ## Run locally
 
 ```bash
 npm install
-npm run dev
+npm run dev       # http://localhost:5173
+npm run build     # type-check + production build into dist/
+npm run preview   # serve the production build
 ```
 
-Vite will print a local URL, usually `http://localhost:5173`.
+## Contact form
 
-## Build and preview
+By default the form opens the visitor's mail app with the message pre-filled. To send through
+[Formspree](https://formspree.io) instead, set `VITE_FORM_ENDPOINT` (see `.env.example`) locally in
+`.env`, and on GitHub as a repository **variable** (Settings → Secrets and variables → Actions → Variables).
 
-```bash
-npm run build
-npm run preview
-```
+## Deploy (GitHub Pages)
 
-The production-ready static site is generated in `dist/`. GitHub Pages hosts that output; it does not need a Vue server running in production.
-
-## Preserve your existing assets
-
-Before deploying, copy the **contents of your existing portfolio's `assets/` folder** into `public/assets/` in this Vue project. For example:
-
-```text
-public/assets/
-├── docs/Kubeshan-Govender-CV.pdf
-├── images/profile.jpg
-└── certs/
-    ├── education/
-    ├── ibm/
-    ├── bpesa/
-    ├── microsoft/
-    └── other/
-```
-
-Keep file names, capitalization, spaces, and folder names unchanged. These assets are copied into `dist/assets/` at build time. If you do not copy the original assets, the site will still build, but your CV and certificate links will not have the files to open and the profile image will fall back.
-
-## Deploy to GitHub Pages
-
-1. Copy this project into the root of your portfolio repository.
-2. Copy your existing assets into `public/assets/` as explained above.
-3. Commit and push to your default branch (`main` or `master`; both are included in the workflow).
-4. In the GitHub repository, open **Settings → Pages**.
-5. Under **Build and deployment → Source**, choose **GitHub Actions**.
-6. Open the **Actions** tab and wait for the `Deploy Vue portfolio to GitHub Pages` workflow to complete successfully.
-
-The workflow automatically builds and publishes every push to `main`. `vite.config.js` uses `base: './'` to keep built asset paths relative, which makes the project portable to a repository Pages URL such as `https://<username>.github.io/<repository>/`.
-
-## Project structure
-
-```text
-src/
-├── App.vue                    # Main page, hero, experience, skills, credentials, contact
-├── main.js                    # Vue app entry point
-├── style.css                  # Pastel-green design system and responsive layout
-└── components/
-    ├── AtlasExplorer.vue      # Reactive map pins, filters, destination detail card
-    └── ProjectShowcase.vue    # Data-driven project cards
-public/assets/                 # Put the original CV, profile photo, and certificates here
-.github/workflows/deploy.yml   # Builds and deploys to GitHub Pages
-```
-
-## Notes
-
-- The navigation uses in-page anchors rather than client-side routing, so no SPA fallback configuration is needed.
-- The contact email, GitHub links, CV path, and certificate paths are retained from the supplied portfolio.
-- Do not commit private credentials or API keys to a public portfolio repository.
+`.github/workflows/deploy.yml` builds and deploys on every push to `main`.
+One-time setup: repository **Settings → Pages → Source: GitHub Actions**.
