@@ -13,7 +13,7 @@ comes from [`src/content.json`](src/content.json). Edit that file and rebuild; n
 - `levels[].status` is `done`, `current` or `next`. The `current` level is selected by default;
   `next` levels are left out of the Classic CV view. Any number of levels works.
 - Leave `demo`, `image` or `linkedin` empty (`""`) to hide that link or show a placeholder.
-- Images and the CV live in [`public/`](public); reference them without a leading slash, e.g. `"cv.pdf"`.
+- Images and the CV live in [`public/`](public); reference them without a leading slash, e.g. `"assets/docs/Kubeshan-Govender-CV.pdf"`.
 
 Recruiters can be sent straight to the CV view: `https://<user>.github.io/Portfolio/?view=classic`.
 
