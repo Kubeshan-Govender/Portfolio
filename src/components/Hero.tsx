@@ -1,5 +1,5 @@
 import type { MouseEvent } from 'react'
-import { copy, fill, person } from '../content'
+import { asset, copy, fill, highlights, isUnset, person } from '../content'
 
 /** Smooth-scroll to a hash target, respecting reduced-motion, then move focus there. */
 export function scrollToHash(event: MouseEvent<HTMLAnchorElement>) {
@@ -16,20 +16,42 @@ export function scrollToHash(event: MouseEvent<HTMLAnchorElement>) {
 export default function Hero() {
   const t = copy.hero
   return (
-    <section id="top" className="container hero">
-      <p className="eyebrow">{t.eyebrow}</p>
-      <h1>{fill(t.title, { name: person.name })}</h1>
-      <p className="hero__intro">
-        {fill(t.intro, { specialty: person.specialty, city: person.city, targetRole: person.targetRole })}
-      </p>
-      <div className="hero__actions">
-        <a href="#map" className="btn btn--gold btn--lg btn--pixel" onClick={scrollToHash}>
-          {t.start}
-        </a>
-        <a href="#contact" className="btn btn--outline btn--lg" onClick={scrollToHash}>
-          {t.contact}
-        </a>
+    <section id="top" className="container hero" aria-labelledby="hero-title">
+      <div className="hero__text">
+        <p className="eyebrow">
+          {person.role} · {person.city}
+        </p>
+        <h1 id="hero-title">{person.name}</h1>
+        <p className="hero__headline">{person.headline}</p>
+        <p className="hero__summary">{person.summary}</p>
+        <div className="hero__actions">
+          <a href="#projects" className="btn btn--primary btn--lg" onClick={scrollToHash}>
+            {t.work}
+          </a>
+          <a href="#contact" className="btn btn--outline btn--lg" onClick={scrollToHash}>
+            {t.contact}
+          </a>
+        </div>
       </div>
+      {!isUnset(person.photo) && (
+        <div className="hero__photo">
+          <img
+            src={asset(person.photo)}
+            alt={fill(t.photoAlt, { name: person.name })}
+            width="360"
+            height="360"
+            fetchPriority="high"
+          />
+        </div>
+      )}
+      <ul className="highlights" role="list">
+        {highlights.map((h) => (
+          <li key={h.label}>
+            <strong>{h.value}</strong>
+            <span>{h.label}</span>
+          </li>
+        ))}
+      </ul>
     </section>
   )
 }

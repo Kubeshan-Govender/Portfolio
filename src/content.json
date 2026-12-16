@@ -1,49 +1,53 @@
 {
   "meta": {
     "title": "Kubeshan Govender · Software Developer",
-    "description": "Portfolio of Kubeshan Govender, a software developer in KwaZulu-Natal, South Africa. Education, experience, projects, skills and CV."
+    "description": "Kubeshan Govender is a software developer in KwaZulu-Natal, South Africa, working in C#/.NET, SQL and full-stack web development. Experience, projects, skills, certifications and CV."
   },
   "person": {
     "name": "Kubeshan Govender",
-    "shortName": "Kubeshan",
-    "class": "Software Developer",
-    "specialty": "C#/.NET, SQL and full-stack web development",
+    "initials": "KG",
+    "role": "Software Developer",
+    "headline": "Junior Software Developer at Traq Software Solutions",
     "city": "KwaZulu-Natal, South Africa",
-    "targetRole": "software developer",
+    "summary": "I build practical, reliable software with C#/.NET, SQL and modern web tools. My background in applied mathematics and computer science shapes how I approach problems: break them down, reason carefully, and ship something people can actually use.",
+    "photo": "assets/images/profile.jpg",
     "email": "kubeshangovender040908@gmail.com",
     "github": "https://github.com/Kubeshan-Govender",
     "linkedin": "",
     "cvPdf": "assets/docs/Kubeshan-Govender-CV.pdf"
   },
+  "highlights": [
+    { "value": "BSc", "label": "Applied Mathematics & Computer Science, UNISA" },
+    { "value": "2026", "label": "Joined Traq Software Solutions as a developer" },
+    { "value": "27", "label": "Certificates in software, AI and leadership" }
+  ],
   "copy": {
     "skipLink": "Skip to content",
-    "nav": { "journey": "Journey", "projects": "Projects", "skills": "Skills", "gameView": "Game view", "classicView": "Classic CV", "viewGroup": "View mode", "downloadCv": "Download CV" },
+    "nav": { "experience": "Experience", "projects": "Projects", "skills": "Skills", "certifications": "Certifications", "contact": "Contact", "interactive": "Interactive", "cv": "CV view", "viewGroup": "Experience view", "downloadCv": "Download CV" },
     "hero": {
-      "eyebrow": "PLAYER ONE · CLASS: SOFTWARE DEVELOPER",
-      "title": "Hi, I'm {name}. Welcome to my journey.",
-      "intro": "Developer focused on {specialty}. Based in {city} and always ready for the next quest as a {targetRole}.",
-      "start": "▶ Press start",
-      "contact": "Contact me"
+      "work": "View my work",
+      "contact": "Get in touch",
+      "photoAlt": "Portrait of {name}"
     },
     "journey": {
-      "eyebrow": "WORLD MAP",
+      "eyebrow": "Experience",
       "title": "Education & experience",
-      "help": "Click a level, or use the arrows, to travel through my journey.",
-      "progress": "Progress: level {n} of {total}",
-      "level": "LEVEL",
-      "skillsUnlocked": "SKILLS UNLOCKED",
-      "prev": "◀ Previous level",
-      "next": "Next level ▶",
-      "status": { "done": "COMPLETED", "current": "IN PROGRESS", "next": "NEXT QUEST" }
+      "help": "Select a step on the timeline, or use the arrow keys, to see the details.",
+      "progress": "Step {n} of {total}",
+      "keySkills": "Key skills",
+      "prev": "Previous",
+      "next": "Next",
+      "status": { "done": "Completed", "current": "Current", "next": "Next step" }
     },
-    "projects": { "eyebrow": "SIDE QUESTS COMPLETED", "title": "Projects", "noImage": "[ project screenshot ]", "demo": "Live demo ↗", "repo": "Source code ↗" },
-    "skills": { "eyebrow": "INVENTORY", "title": "Skills & tools" },
+    "projects": { "eyebrow": "Selected work", "title": "Projects", "demo": "Live demo", "repo": "Source code" },
+    "skills": { "eyebrow": "Toolkit", "title": "Skills & tools" },
+    "certifications": { "eyebrow": "Learning", "title": "Certifications", "intro": "Formal education, technical courses and professional development. Select a certificate to view it.", "showAll": "Show all {count}", "showFewer": "Show fewer", "verify": "Verify online" },
     "contact": {
-      "eyebrow": "PLAYER 2, READY?",
-      "title": "Let's team up.",
-      "text": "Hiring, or have a project in mind? Send me a message and I'll get back to you.",
-      "github": "GitHub ↗",
-      "linkedin": "LinkedIn ↗",
+      "eyebrow": "Contact",
+      "title": "Let's work together.",
+      "text": "Hiring for a developer role, or have a project in mind? Send me a message and I'll get back to you.",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
       "name": "Name",
       "namePlaceholder": "Your name",
       "email": "Email",
@@ -56,28 +60,67 @@
       "error": "Something went wrong. Please email me directly instead.",
       "subject": "Portfolio enquiry from {name}"
     },
-    "footer": { "thanks": "Thanks for playing ♥" }
+    "footer": { "note": "Built with React and TypeScript" }
   },
   "levels": [
-    { "kind": "High school", "title": "Mountview Secondary School", "sub": "National Senior Certificate (with merit)", "dates": "Graduated 2022", "desc": "Completed my National Senior Certificate and received a Matric Merit Certificate, building the maths foundation that led me into computer science.", "skills": ["Mathematics", "Discipline", "Curiosity"], "status": "done" },
-    { "kind": "First job", "title": "Faith Marquee Hire", "sub": "Marquee Rigger", "dates": "2019 — 2023", "desc": "Installed, dismantled and maintained event structures for private and corporate events, working as a team under strict deadlines.", "skills": ["Teamwork", "Working under pressure", "Reliability"], "status": "done" },
-    { "kind": "IT support", "title": "Faith Trucking", "sub": "IT Support, Admin & Fleet Maintenance Assistant", "dates": "2023 — Present", "desc": "Automated delivery-note data capture to improve speed and accuracy, and handled invoicing, statements, client emails and day-to-day computer support.", "skills": ["Automation", "IT support", "Business admin"], "status": "done" },
-    { "kind": "Bootcamp", "title": "FNB App Academy", "sub": "Certificate in Full Stack Development", "dates": "2025", "desc": "Completed FNB App Academy's full-stack development programme and took part in the 2025 Inter-Varsity Hackathon.", "skills": ["Full-stack development", "Web apps", "Hackathons"], "status": "done" },
-    { "kind": "Leadership", "title": "Unisa Developer Society (UDS)", "sub": "Regional Representative & Deputy Treasurer", "dates": "Apr 2025 — Dec 2025", "desc": "Represented the society in KwaZulu-Natal, engaged with members and university stakeholders, and helped track expenses, estimate budgets and reconcile accounts.", "skills": ["Leadership", "Budgeting", "Communication"], "status": "done" },
-    { "kind": "Degree", "title": "University of South Africa (UNISA)", "sub": "BSc Applied Mathematics & Computer Science", "dates": "Completed 2026", "desc": "A degree that brought together mathematical thinking, computing and the habit of working through complex problems step by step.", "skills": ["Algorithms", "C++", "Applied maths"], "status": "done" },
-    { "kind": "Job", "title": "Traq Software Solutions", "sub": "Junior Software Developer", "dates": "Feb 2026 — Present", "desc": "Contributing to software development in a professional team: applying programming, debugging and problem-solving skills to production-ready solutions, and working with teammates to turn requirements into reliable features.", "skills": ["C#", "SQL", "Debugging"], "status": "current" },
-    { "kind": "Next quest", "title": "Your team?", "sub": "Software developer", "dates": "Open to opportunities", "desc": "I'd love to keep growing on a team that builds useful, well-crafted software, where I can learn from experienced engineers and own real features.", "skills": ["Ready to learn", "Team player"], "status": "next" }
+    { "kind": "School", "title": "Mountview Secondary School", "sub": "National Senior Certificate (with merit)", "dates": "Graduated 2022", "desc": "Completed my National Senior Certificate and received a Matric Merit Certificate, building the maths foundation that led me into computer science.", "skills": ["Mathematics", "Discipline", "Curiosity"], "status": "done" },
+    { "kind": "Work", "title": "Faith Marquee Hire", "sub": "Marquee Rigger", "dates": "2019 — 2023", "desc": "Installed, dismantled and maintained event structures for private and corporate events, working as part of a team under strict deadlines.", "skills": ["Teamwork", "Working under pressure", "Reliability"], "status": "done" },
+    { "kind": "IT support", "title": "Faith Trucking", "sub": "IT Support, Admin & Fleet Maintenance Assistant", "dates": "2023 — Present", "desc": "Automated delivery-note data capture to improve speed and accuracy, and handled invoicing, statements, client email and day-to-day computer support.", "skills": ["Process automation", "IT support", "Business administration"], "status": "done" },
+    { "kind": "Training", "title": "FNB App Academy", "sub": "Certificate in Full Stack Development", "dates": "2025", "desc": "Completed FNB App Academy's full-stack development programme and took part in the 2025 Inter-Varsity Hackathon.", "skills": ["Full-stack development", "Web applications", "Hackathon"], "status": "done" },
+    { "kind": "Leadership", "title": "Unisa Developer Society (UDS)", "sub": "Regional Representative & Deputy Treasurer", "dates": "Apr 2025 — Dec 2025", "desc": "Represented the society in KwaZulu-Natal, engaged with members and university stakeholders, and helped track expenses, estimate budgets and reconcile accounts.", "skills": ["Leadership", "Budgeting", "Stakeholder communication"], "status": "done" },
+    { "kind": "Degree", "title": "University of South Africa (UNISA)", "sub": "BSc Applied Mathematics & Computer Science", "dates": "Completed 2026", "desc": "A degree combining mathematical thinking and computing, with a strong focus on working through complex problems step by step.", "skills": ["Algorithms", "C++", "Applied mathematics"], "status": "done" },
+    { "kind": "Developer", "title": "Traq Software Solutions", "sub": "Junior Software Developer", "dates": "Feb 2026 — Present", "desc": "Contributing to software development in a professional team: applying programming, debugging and problem-solving skills to production-ready solutions, and working with teammates to turn requirements into reliable features.", "skills": ["C#", "SQL", "Debugging"], "status": "current" },
+    { "kind": "Next", "title": "Open to opportunities", "sub": "Software developer", "dates": "Available on request", "desc": "I want to keep growing on a team that builds useful, well-crafted software, where I can learn from experienced engineers and take ownership of real features.", "skills": ["Eager to learn", "Team player"], "status": "next" }
   ],
   "projects": [
     { "title": "Mars Rover: First Footprints", "desc": "A physics-based Unity game: drive a six-wheel rover with an articulated rocker-bogie suspension, motor-driven wheels and terrain-dependent grip across Mars, scan sites, collect rock samples and transmit the data back to base. All sound is synthesised in code.", "tags": ["Unity 6", "C#", "Game physics"], "image": "assets/projects/mars-rover.jpg", "demo": "", "repo": "https://github.com/Kubeshan-Govender/MarsRover" },
-    { "title": "Invoice Builder", "desc": "A practical desktop tool that simplifies invoice creation, client billing and everyday business admin. Built to solve a real problem I saw at work.", "tags": ["C#", "Desktop app", "Business tools"], "image": "", "demo": "", "repo": "https://github.com/Kubeshan-Govender/Invoice-Builder" },
-    { "title": "Car Dealership Website", "desc": "A static website for a local car salesman, focused on presenting stock and contact details in a clear, approachable way.", "tags": ["HTML", "CSS", "Client work"], "image": "", "demo": "", "repo": "https://github.com/Kubeshan-Govender/Car-Dealership" },
-    { "title": "Portfolio Website", "desc": "This site: a game-themed, accessible portfolio with a world-map journey and a one-click classic CV view for recruiters.", "tags": ["React", "TypeScript", "Vite"], "image": "", "demo": "", "repo": "https://github.com/Kubeshan-Govender/Portfolio" }
+    { "title": "Invoice Builder", "desc": "A desktop tool that simplifies invoice creation, client billing and everyday business administration, built to solve a real problem I saw at work.", "tags": ["C#", "Desktop app", "Business tools"], "image": "", "demo": "", "repo": "https://github.com/Kubeshan-Govender/Invoice-Builder" },
+    { "title": "Car Dealership Website", "desc": "A static website for a local car salesman, focused on presenting stock and contact details clearly.", "tags": ["HTML", "CSS", "Client work"], "image": "", "demo": "", "repo": "https://github.com/Kubeshan-Govender/Car-Dealership" },
+    { "title": "Portfolio Website", "desc": "This site: an accessible, responsive portfolio with an interactive experience timeline and a one-click CV view for recruiters.", "tags": ["React", "TypeScript", "Vite"], "image": "", "demo": "", "repo": "https://github.com/Kubeshan-Govender/Portfolio" }
   ],
   "skills": [
     { "group": "Languages", "items": ["C#", "C++", "JavaScript", "TypeScript", "SQL", "HTML", "CSS"] },
     { "group": "Frameworks", "items": [".NET Framework", "Qt Framework", "Unity", "React"] },
     { "group": "Tools", "items": ["Microsoft SQL Server", "Visual Studio", "Git & GitHub", "Microsoft Office"] },
-    { "group": "Soft skills", "items": ["Problem solving", "Debugging", "Team collaboration", "Technical communication"] }
+    { "group": "Professional", "items": ["Problem solving", "Debugging", "Team collaboration", "Technical communication"] }
+  ],
+  "certifications": [
+    { "issuer": "Education", "note": "UNISA and secondary school", "items": [
+      { "title": "BSc Applied Mathematics & Computer Science", "sub": "University of South Africa · 2026", "file": "assets/certs/education/degree.jpg" },
+      { "title": "National Senior Certificate", "sub": "Mountview Secondary School · 2022", "file": "assets/certs/education/NSC-certificate.jpg" },
+      { "title": "Matric Merit Certificate", "sub": "Mountview Secondary School", "file": "assets/certs/education/Matric-Merit.jpg" }
+    ] },
+    { "issuer": "IBM", "note": "AI and software development", "items": [
+      { "title": "Intelligent by Design: Build an AI Agent", "sub": "IBM", "file": "assets/certs/ibm/IBM_Building_AI_Agent.jpg" },
+      { "title": "Using Generative AI for Software Development", "sub": "IBM", "file": "assets/certs/ibm/IBM_AI_Coding_Cert.jpg" },
+      { "title": "IBM Granite Models for Software Development", "sub": "IBM", "file": "assets/certs/ibm/IBM_Granite_Cert.jpg" }
+    ] },
+    { "issuer": "Microsoft", "note": "AI leadership", "items": [
+      { "title": "AI Transformation Leader", "sub": "Microsoft", "file": "assets/certs/microsoft/Microsoft-AI Transformation Leader.jpg", "verify": "https://learn.microsoft.com/api/credentials/share/en-us/KUBESHANGOVENDER-9445/29689969172E3030?sharingId=76B064C826971E30" }
+    ] },
+    { "issuer": "Programmes & events", "note": "Full-stack training and hackathons", "items": [
+      { "title": "Certificate in Full Stack Development", "sub": "FNB App Academy · 2025", "file": "assets/certs/other/fnb-certificate.jpg" },
+      { "title": "Inter-Varsity Hackathon", "sub": "Participant · 2025", "file": "assets/certs/other/InterVarsity.jpg" }
+    ] },
+    { "issuer": "BPESA", "note": "Professional and leadership development", "collapse": 4, "items": [
+      { "title": "AI Transformation Leader", "sub": "BPESA", "file": "assets/certs/bpesa/AI Transformation Leader.jpg" },
+      { "title": "Strategic Thinking", "sub": "BPESA", "file": "assets/certs/bpesa/Strategic Thinking.jpg" },
+      { "title": "Change Management", "sub": "BPESA", "file": "assets/certs/bpesa/Change Management.jpg" },
+      { "title": "Innovation", "sub": "BPESA", "file": "assets/certs/bpesa/Innovation.jpg" },
+      { "title": "Advanced Active Listening for Customer Insights", "sub": "BPESA", "file": "assets/certs/bpesa/Advanced Active Listening for Customer Insights.jpg" },
+      { "title": "Communicating Through Conflict", "sub": "BPESA", "file": "assets/certs/bpesa/Communicating Through Conflict.jpg" },
+      { "title": "Conflict Management", "sub": "BPESA", "file": "assets/certs/bpesa/Conflict Management.jpg" },
+      { "title": "Empowering Employee Decision Making", "sub": "BPESA", "file": "assets/certs/bpesa/Empowering Employee Decision Making.jpg" },
+      { "title": "Giving Effective Feedback", "sub": "BPESA", "file": "assets/certs/bpesa/Giving Effective Feedback.jpg" },
+      { "title": "Leading by Example", "sub": "BPESA", "file": "assets/certs/bpesa/Leading by Example.jpg" },
+      { "title": "Leading Through Crisis", "sub": "BPESA", "file": "assets/certs/bpesa/Leading Through Crisis.jpg" },
+      { "title": "Leading with Empathy and Social Skills", "sub": "BPESA", "file": "assets/certs/bpesa/Leading with Empathy and Social Skills.jpg" },
+      { "title": "Performance Reviews 101", "sub": "BPESA", "file": "assets/certs/bpesa/Performance Reviews 101.jpg" },
+      { "title": "Planning and Delegation", "sub": "BPESA", "file": "assets/certs/bpesa/Planning and Delegation.jpg" },
+      { "title": "Planning and Delegation in a Team Setting", "sub": "BPESA", "file": "assets/certs/bpesa/Planning and Delegation in a Team Setting.jpg" },
+      { "title": "Productivity Tools and Techniques", "sub": "BPESA", "file": "assets/certs/bpesa/Productivity Tools and Techniques.jpg" },
+      { "title": "Safeguarding Policy", "sub": "BPESA", "file": "assets/certs/bpesa/Safeguarding Policy.jpg" },
+      { "title": "The Leadership Voice", "sub": "BPESA", "file": "assets/certs/bpesa/The Leadership Voice.jpg" }
+    ] }
   ]
 }
