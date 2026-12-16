@@ -1,23 +1,25 @@
-import { copy, levels } from '../content'
+import { levels } from '../content'
 
+/** Plain reverse-chronological CV list (leaves out "next" steps). */
 export default function ClassicTimeline() {
   const rows = levels.filter((l) => l.status !== 'next').reverse()
   return (
-    <section id="map" className="container section section--classic" tabIndex={-1} aria-labelledby="map-title">
-      <h2 id="map-title">{copy.journey.title}</h2>
-      <ol className="timeline">
-        {rows.map((level) => (
-          <li key={`${level.title}-${level.sub}`} className="timeline__row">
-            <p className="timeline__dates">{level.dates}</p>
-            <div className="timeline__body">
-              <h3>
-                {level.sub} <span className="dim">· {level.title}</span>
-              </h3>
-              <p className="muted">{level.desc}</p>
-            </div>
-          </li>
-        ))}
-      </ol>
-    </section>
+    <ol className="timeline">
+      {rows.map((level) => (
+        <li key={`${level.title}-${level.sub}`} className="timeline__row">
+          <p className="timeline__dates">{level.dates}</p>
+          <div className="timeline__body">
+            <h3>{level.sub}</h3>
+            <p className="timeline__org">{level.title}</p>
+            <p className="muted">{level.desc}</p>
+            <ul className="tags" role="list" aria-label="Key skills">
+              {level.skills.map((s) => (
+                <li key={s}>{s}</li>
+              ))}
+            </ul>
+          </div>
+        </li>
+      ))}
+    </ol>
   )
 }

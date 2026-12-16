@@ -45,48 +45,50 @@ export default function Contact() {
   const label = status === 'sending' ? t.sending : status === 'sent' ? t.sent : t.send
 
   return (
-    <section id="contact" className="container section section--contact" tabIndex={-1} aria-labelledby="contact-title">
-      <div className="contact">
-        <div className="contact__intro">
-          <p className="eyebrow eyebrow--sm">{t.eyebrow}</p>
-          <h2 id="contact-title">{t.title}</h2>
-          <p className="muted contact__text">{t.text}</p>
-          <a href={`mailto:${person.email}`} className="contact__email accent">
-            {person.email}
-          </a>
-          <div className="contact__social">
-            {!isUnset(person.github) && (
-              <a href={person.github} target="_blank" rel="noopener noreferrer">
-                {t.github}
-              </a>
-            )}
-            {!isUnset(person.linkedin) && (
-              <a href={person.linkedin} target="_blank" rel="noopener noreferrer">
-                {t.linkedin}
-              </a>
-            )}
+    <section id="contact" className="section section--alt" tabIndex={-1} aria-labelledby="contact-title">
+      <div className="container">
+        <div className="contact">
+          <div className="contact__intro">
+            <p className="eyebrow">{t.eyebrow}</p>
+            <h2 id="contact-title">{t.title}</h2>
+            <p className="muted contact__text">{t.text}</p>
+            <a href={`mailto:${person.email}`} className="contact__email link-accent">
+              {person.email}
+            </a>
+            <div className="contact__social">
+              {!isUnset(person.github) && (
+                <a href={person.github} target="_blank" rel="noopener noreferrer">
+                  {t.github} <span aria-hidden="true">↗</span>
+                </a>
+              )}
+              {!isUnset(person.linkedin) && (
+                <a href={person.linkedin} target="_blank" rel="noopener noreferrer">
+                  {t.linkedin} <span aria-hidden="true">↗</span>
+                </a>
+              )}
+            </div>
           </div>
+          <form className="contact__form" onSubmit={onSubmit}>
+            <label className="field">
+              {t.name}
+              <input type="text" name="name" required autoComplete="name" placeholder={t.namePlaceholder} />
+            </label>
+            <label className="field">
+              {t.email}
+              <input type="email" name="email" required autoComplete="email" placeholder={t.emailPlaceholder} />
+            </label>
+            <label className="field">
+              {t.message}
+              <textarea name="message" rows={5} required placeholder={t.messagePlaceholder} />
+            </label>
+            <button type="submit" className="btn btn--primary btn--lg" disabled={status === 'sending'}>
+              {label}
+            </button>
+            <p role="status" className="form-error">
+              {status === 'error' ? t.error : ''}
+            </p>
+          </form>
         </div>
-        <form className="contact__form" onSubmit={onSubmit}>
-          <label className="field">
-            {t.name}
-            <input type="text" name="name" required autoComplete="name" placeholder={t.namePlaceholder} />
-          </label>
-          <label className="field">
-            {t.email}
-            <input type="email" name="email" required autoComplete="email" placeholder={t.emailPlaceholder} />
-          </label>
-          <label className="field">
-            {t.message}
-            <textarea name="message" rows={4} required placeholder={t.messagePlaceholder} />
-          </label>
-          <button type="submit" className="btn btn--gold btn--submit" disabled={status === 'sending'}>
-            {label}
-          </button>
-          <p role="status" className="form-error">
-            {status === 'error' ? t.error : ''}
-          </p>
-        </form>
       </div>
     </section>
   )

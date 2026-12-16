@@ -7,7 +7,7 @@ export default function Footer() {
         <span>
           © {new Date().getFullYear()} {person.name}
         </span>
-        <span className="pixel">{copy.footer.thanks}</span>
+        <span>{copy.footer.note}</span>
       </div>
     </footer>
   )
